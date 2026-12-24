@@ -258,6 +258,8 @@
 
 
 
+  .device-milestones { margin-bottom: 20px; }
+  .device-milestones mark { padding-inline: 2px; border-radius: 3px; background: var(--amber-fill); color: var(--amber-text); }
   .device-gantt-scroll { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; background: var(--bg); }
   .device-gantt { --label-width: 126px; min-width: 1260px; color: var(--text); font-size: 13px; }
   .gantt-row { display: grid; grid-template-columns: var(--label-width) minmax(0, 1fr); border-bottom: 1px dashed var(--border); }
@@ -393,6 +395,57 @@
 
   <section class="device-revision" aria-labelledby="device-ui">
     <h3 class="section-title ui" id="device-ui">想帮帮设备模块改版时间轴</h3>
+    <div class="timeline ui-timeline device-milestones" role="list" aria-labelledby="device-ui">
+      <div class="milestone" role="listitem">
+        <div class="m-date"><time datetime="2026-11-23">11月23日</time></div>
+        <div class="m-dot amber" aria-hidden="true"></div>
+        <div class="m-card">
+          <div class="m-title">设备板块设计稿交付</div>
+          <p class="m-desc">包括我的设备、焕新、检修、调度、守护</p>
+        </div>
+      </div>
+      <div class="milestone" role="listitem">
+        <div class="m-date"><time datetime="2026-11-25">11月25日</time></div>
+        <div class="m-dot amber" aria-hidden="true"></div>
+        <div class="m-card">
+          <div class="m-title">四大核心模块新需求沟通</div>
+          <p class="m-desc">包括焕新、检修、调度、守护</p>
+          <p class="m-desc">由 PM 触发，基于体验打磨的考量共同评估，推进<mark>页面重构</mark>。</p>
+        </div>
+      </div>
+      <div class="milestone" role="listitem">
+        <div class="m-date"><time datetime="2026-12-04">12月4日</time></div>
+        <div class="m-dot amber" aria-hidden="true"></div>
+        <div class="m-card">
+          <div class="m-title">「我的设备」新需求沟通</div>
+          <p class="m-desc">由 PM 触发，基于体验打磨的考量共同评估，推进<mark>页面重构</mark>。</p>
+        </div>
+      </div>
+      <div class="milestone" role="listitem">
+        <div class="m-date"><time datetime="2026-12-04">12月4日</time>–<time datetime="2027-01-08">1月8日</time></div>
+        <div class="m-dot amber" aria-hidden="true"></div>
+        <div class="m-card">
+          <div class="m-title">「我的设备」页面分批交付</div>
+          <p class="m-desc">敏捷沟通，分批交付，包括一级页和二级页</p>
+        </div>
+      </div>
+      <div class="milestone" role="listitem">
+        <div class="m-date"><time datetime="2026-12-28">12月28日</time></div>
+        <div class="m-dot amber" aria-hidden="true"></div>
+        <div class="m-card">
+          <div class="m-title">焕新、检修终稿</div>
+          <p class="m-desc">含一级页和二级页</p>
+        </div>
+      </div>
+      <div class="milestone" role="listitem">
+        <div class="m-date"><time datetime="2027-01-08">1月8日</time></div>
+        <div class="m-dot amber" aria-hidden="true"></div>
+        <div class="m-card">
+          <div class="m-title">调度、守护终稿</div>
+          <p class="m-desc">含一级页和二级页</p>
+        </div>
+      </div>
+    </div>
     <div class="device-gantt-scroll" role="region" aria-labelledby="device-ui" tabindex="0">
       <div class="device-gantt">
         <div class="gantt-row gantt-calendar">
